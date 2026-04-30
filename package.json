@@ -1,0 +1,21 @@
+{
+  "name": "playkit",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Modular AI-powered kids learning games platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "packages/game-engine/*"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.2",
+    "typescript": "^5.8.3",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["react", "react-native"],
+    "noEmit": true
+  },
+  "references": [
+    { "path": "../../packages/ai" },
+    { "path": "../../packages/content" },
+    { "path": "../../packages/data" },
+    { "path": "../../packages/game-engine/memory" }
+  ],
+  "include": ["App.tsx", "index.ts", "src/**/*.ts", "src/**/*.tsx"]
+}

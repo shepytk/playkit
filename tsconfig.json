@@ -1,0 +1,13 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/data" },
+    { "path": "packages/content" },
+    { "path": "packages/ai" },
+    { "path": "packages/ui" },
+    { "path": "packages/game-engine/memory" },
+    { "path": "packages/game-engine/puzzle" },
+    { "path": "packages/game-engine/story" },
+    { "path": "apps/tablet-app" }
+  ]
+}
