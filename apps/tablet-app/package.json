@@ -14,7 +14,7 @@
     "@okg/content": "0.1.0",
     "@okg/data": "0.1.0",
     "@okg/game-engine-memory": "0.1.0",
-    "expo": "~52.0.40",
+    "expo": "~55.0.18",
     "react": "18.3.1",
     "react-native": "0.76.8"
   },
